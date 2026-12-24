@@ -2,10 +2,10 @@ Verified with Flutter 3.24.5 / Dart 3.5.4:
 flutter analyze --no-pub: No issues found!
 flutter test --no-pub --update-goldens: +3 All tests passed!
 flutter build web --no-pub: Built build/web
-flutter doctor: Chrome (web) and connected devices available; Android SDK and Android Studio unavailable. No Android device or emulator test performed.
+Initial flutter doctor: Chrome (web) and connected devices available; Android SDK and Android Studio initially unavailable. Subsequent Android results below.
 DartPad Flutter 3.50.3: all six Hot Reload experiments and one Hot Restart performed; final analyzer Problems 0. See README.
 Additional Android verification:
 flutter build apk --debug --no-pub --target-platform android-arm64,android-x64: Built app-debug.apk.
 APK signing verified with apksigner. Android emulator API 23 (x86_64) booted in software mode; adb install Success; launcher activity started and app interface was captured at 480x854 (android-emulator-verified.png).
 Real phone: student installed the APK, increased counter to 3 and typed Роман; original screenshot real-android-phone.png.
-Android SDK 34 / build-tools 34.0.0 installed; flutter doctor recognized Android SDK but reported unknown Android SDK license status at time of check.
+Android SDK 34 / build-tools 34.0.0 installed. Final flutter doctor: [✓] Android toolchain; All Android licenses accepted. Other non-target checks still report Linux desktop dependencies, Android Studio unavailable and proxy validation exception. Actual output excerpt in flutter-doctor-excerpt.txt.

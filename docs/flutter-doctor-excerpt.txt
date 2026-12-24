@@ -1,0 +1,12 @@
+Flutter doctor -v — actual output excerpt
+[✓] Flutter (Channel stable, 3.24.5, on Debian GNU/Linux 13 (trixie) 6.18.64, locale C.UTF-8)
+[✓] Android toolchain - develop for Android devices (Android SDK version 34.0.0)
+    • Platform android-34, build-tools 34.0.0
+    • All Android licenses accepted.
+[✓] Chrome - develop for the web
+[✗] Linux toolchain - develop for Linux desktop
+[!] Android Studio (not installed)
+[☠] Proxy Configuration (the doctor check crashed)
+[✓] Connected device (2 available)
+[✓] Network resources
+    ! Doctor found issues in 3 categories.

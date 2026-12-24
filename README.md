@@ -36,6 +36,6 @@
 
 ## Фактичні перевірки
 
-Flutter 3.24.5 / Dart 3.5.4: flutter analyze — No issues found; flutter test — 3 тести пройшли. docs/initial.png і docs/non_empty.png — справжні кадри widget test у розмірі 432×768. Після першої вебперевірки додатково встановлено Android SDK 34; APK зібрано, підтверджено запуск на справжньому Android-емуляторі API 23 і на телефоні студента. На момент перевірки flutter doctor повідомив, що статус ліцензій Android SDK невідомий; виконання шести експериментів перевірено у вебсередовищі DartPad з Flutter 3.50.3, де Material-імпорт адаптовано до material_ui.
+Flutter 3.24.5 / Dart 3.5.4: flutter analyze — No issues found; flutter test — 3 тести пройшли. docs/initial.png і docs/non_empty.png — справжні кадри widget test у розмірі 432×768. Після першої вебперевірки додатково встановлено Android SDK 34; APK зібрано, підтверджено запуск на справжньому Android-емуляторі API 23 і на телефоні студента. Після прийняття ліцензій flutter doctor підтвердив Android toolchain [✓] (SDK 34.0.0), усі Android-ліцензії прийнято; фактичний витяг додається у docs/flutter-doctor-excerpt.txt та PNG (візуалізований текст, не знімок термінала); виконання шести експериментів перевірено у вебсередовищі DartPad з Flutter 3.50.3, де Material-імпорт адаптовано до material_ui.
 
 Скріншоти фактичного запуску: docs/android-emulator-verified.png і docs/real-android-phone.png. APK для телефона зібрано та перевірено підпис.
