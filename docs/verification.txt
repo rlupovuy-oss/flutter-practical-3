@@ -1,0 +1,6 @@
+Verified with Flutter 3.24.5 / Dart 3.5.4:
+flutter analyze --no-pub: No issues found!
+flutter test --no-pub --update-goldens: +3 All tests passed!
+flutter build web --no-pub: Built build/web
+flutter doctor: Chrome (web) and connected devices available; Android SDK and Android Studio unavailable. No Android device or emulator test performed.
+DartPad Flutter 3.50.3: all six Hot Reload experiments and one Hot Restart performed; final analyzer Problems 0. See README.
